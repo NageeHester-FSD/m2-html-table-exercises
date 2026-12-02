@@ -9,48 +9,57 @@ Using the [Bootstrap documentation](https://getbootstrap.com/docs/5.3/content/ta
 # Questions
 
 1. Tables
-    * `class=”???”`
+    * `class=”table”`
 2. Variants
     * `class=”table-primary”`
-    * `class=”table-???”`
+    * `class=”table-secondary”`
     * `class=”table-success”`
-    * `class=”table-???”`
+    * `class=”table-danger”`
     * `class=”table-warning”`
-    * `class=”table-???”`
+    * `class=”table-info”`
     * `class=”table-light”`
-    * `class=”table-???"`
+    * `class=”table-dark"`
 3. Accented tables 
     * Striped rows 
-        * `class=”table-???”`
+        * `class=”table-striped”`
     * Striped columns
-        * `class=”Table-striped-columns”`
+        * `class=”table-striped-columns”`
 4. Hoverable rows (within a `<tbody>`.)
-    * `class=”table-???”`
+    * `class=”table-hover”`
 5. Active tables
     * `class=”table-active”`
 6. Table borders
-    * `class=”table-???”`
+    * `class=”table-bordered”`
 7. Tables without borders
-    * `class=”table-???”`
+    * `class=”table-borderless"`
 8. Small Tables
-    * `class=”table-???”`
+    * `class=”table-sm”`
 9. Table group dividers (Add a thicker border, darker between table groups—`<thead>`, `<tbody>`, and `<tfoot>`)
-    * `class=”table-???-???”`
-        * Change color by changing border-topt-color
+    * `class=”table-group-divider”`
+        * Change color by changing border-top-color
 10. Vertical alignment 
-    * `class=”???-align”`
-11. Nesting
+    * `class=”align-top align-middle align-bottom”`
+11. Nesting: nested tables are styled independently
 12. Anatomy
     * Table head
-        * `class=”???”`
+        * `class=”table-light" or "table-dark"
     * Table body
-        * `class=”tbody”`
+        * '"<tbody>”`
     * Table foot
-        * `class=”???”`
+        * <tfoot>
 13. Captions
     * Put on top	
-        * `class=”???-top”`
+        * `class=”caption-top”`
 14. Responsive tables
-    * `class=”table table-???.”`
+    * <div class=”table-responsive">
+    <table class="table”>
+        ...
+        </table>
+        </div>
         * Breakpoint specific
-            * `class=”table table-???{-???|-md|-lg|-???|-xxl}”`
+            table-responsive-sm
+             table-responsive-md
+              table-responsive-lg
+               table responsive-xl 
+               table-responsive-xxl
+            </div>

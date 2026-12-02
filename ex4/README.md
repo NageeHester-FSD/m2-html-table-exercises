@@ -9,29 +9,29 @@ Here an example of a Bootstrap grid system with a table that incorporates the pr
 # Code
 
 ```
-<div class="???">
+<div class="container">
     <!-- Grid columns -->
-    <div class="???">
+    <div class="row">
         <!-- Grid row -->
-        <div class="???" style="???: orange">
+        <div class="col-md-12" style="background-color: orange">
             <h2>Bootstrap Grid System Example</h2>
             <p>This is a sample content that demonstrates the Bootstrap grid system.</p>
         </div>
-        <div class="???" style="background-color: ???; ???: 20px">
+        <div class="col-md-12" style="background-color: green; padding: 20px">
             <h2>Table Example</h2>
-            <table class="???  ???  ???">
+            <table class="table  table-striped table-hover">
                 <thead>
-                    <tr class="???">
+                    <tr class="table-dark">
                         <th>#</th>
                         <th>Full Name</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <tr class="???">
+                    <tr class="table-light">
                         <td>1</td>
                         <td>John Doe</td>
                     </tr>
-                    <tr class="???">
+                    <tr class="table-light">
                         <td>2</td>
                         <td>Jane Smith</td>
                     </tr>
@@ -40,7 +40,7 @@ Here an example of a Bootstrap grid system with a table that incorporates the pr
                         <td>Mike Johnson</td>
                     </tr>
                 </tbody>
-                <tfoot class="???">
+                <tfoot class="table-light">
                     <tr>
                         <td>Footer</td>
                         <td>. . .</td>
